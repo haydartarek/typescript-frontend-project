@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Takenbeheerder - Task Manager</title>
+    <meta name="description" content="Professionele webapplicatie voor dagelijks takenbeheer gebouwd met TypeScript">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">📋 Takenbeheerder</h1>
+            <p class="subtitle">Organiseer uw dagelijkse taken efficiënt en gemakkelijk</p>
+        </header>
+
+        <div id="stats" class="stats-container">
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="task-input" 
+                    class="task-input" 
+                    placeholder="Voer een nieuwe taak in..."
+                    maxlength="200"
+                    autocomplete="off"
+                >
+                <select id="priority-select" class="priority-select" title="Kies prioriteit">
+                    <option value="low">Laag</option>
+                    <option value="medium" selected>Gemiddeld</option>
+                    <option value="high">Hoog</option>
+                </select>
+                <button id="add-button" class="add-button" title="Taak toevoegen">
+                    ➕ Toevoegen
+                </button>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <div class="filter-group">
+                <label for="search-input">🔍 Zoeken:</label>
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    class="search-input" 
+                    placeholder="Zoek in taken..."
+                    autocomplete="off"
+                >
+            </div>
+            
+            <div class="filter-group">
+                <label for="filter-select">🔽 Filteren:</label>
+                <select id="filter-select" class="filter-select">
+                    <option value="all">Alle taken</option>
+                    <option value="pending">In behandeling</option>
+                    <option value="completed">Voltooid</option>
+                    <option value="high">Hoge prioriteit</option>
+                    <option value="medium">Gemiddelde prioriteit</option>
+                    <option value="low">Lage prioriteit</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="tasks-container">
+            <ul id="task-list" class="task-list">
+            </ul>
+        </div>
+
+        <div class="actions-section">
+            <button id="clear-button" class="clear-button" title="Alle taken verwijderen">
+                🗑️ Alles verwijderen
+            </button>
+        </div>
+
+        <footer class="footer">
+            <p>Haydar Tarek 2026 ©</p>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

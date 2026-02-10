@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Build outputs (اختياري - يمكن إزالة هذا السطر إذا أردت حفظ index.js)
+# src/*.js
+# src/*.js.map
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local

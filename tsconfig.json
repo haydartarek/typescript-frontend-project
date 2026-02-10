@@ -1,0 +1,50 @@
+{
+    "compilerOptions": {
+        /* Taal en Omgeving */
+        "target": "ES2020",
+        "lib": ["ES2020", "DOM", "DOM.Iterable"],
+        
+        /* Modules */
+        "module": "ES2020",
+        "moduleResolution": "node",
+        
+        /* JavaScript Ondersteuning */
+        "allowJs": true,
+        "checkJs": false,
+        
+        /* Output */
+        "outDir": "./src",
+        "removeComments": true,
+        "sourceMap": true,
+        
+        /* Interop Beperkingen */
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "allowSyntheticDefaultImports": true,
+        
+        /* Type Controle */
+        "strict": true,
+        "noImplicitAny": true,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "noImplicitThis": true,
+        "alwaysStrict": true,
+        
+        /* Extra Controles */
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noImplicitReturns": true,
+        "noFallthroughCasesInSwitch": true,
+        
+        /* Volledigheid */
+        "skipLibCheck": true
+    },
+    "include": [
+        "src/**/*.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "**/*.spec.ts"
+    ]
+}
